@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Records</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Records</h1>
+    <form id="form">
+      <input name="name" placeholder="Name" aria-label="Name" maxlength="100" required>
+      <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+      <input name="course" placeholder="Course" aria-label="Course" maxlength="100" required>
+      <input name="year" type="number" min="1" max="5" placeholder="Year (1–5)" aria-label="Year" required>
+      <button id="save">Add student</button>
+      <button type="reset">Clear</button>
+    </form>
+    <p id="message" role="status"></p>
+    <input id="search" type="search" placeholder="Search name, email or course" aria-label="Search">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Name</th><th>Email</th><th>Course</th><th>Year</th><th>Actions</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <nav><button id="prev">Previous</button><span id="info"></span><button id="next">Next</button></nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
